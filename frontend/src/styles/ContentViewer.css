@@ -1,0 +1,105 @@
+/* =============================
+   Content Viewer Styling
+   ============================= */
+
+.content-viewer {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #f9f9ff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+  color: #333;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Title and Description */
+.content-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2b2d42;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.content-desc {
+  font-size: 1.1rem;
+  color: #555;
+  text-align: center;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* Video Frame */
+.content-frame {
+  border-radius: 12px;
+  border: none;
+  margin: 20px 0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Action Buttons (Article, Quiz, Complete) */
+.action-btn {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 12px auto;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button Variants */
+.btn-article {
+  background: #f3f4ff;
+  color: #4b5cff;
+  border: 2px solid #4b5cff;
+}
+
+.btn-article:hover {
+  background: #4b5cff;
+  color: #fff;
+}
+
+.btn-quiz {
+  background: #fff3cd;
+  color: #856404;
+  border: 2px solid #ffe58f;
+}
+
+.btn-quiz:hover {
+  background: #ffe58f;
+  color: #333;
+}
+
+.btn-complete {
+  background: #c8f7c5;
+  color: #2e7d32;
+  border: 2px solid #81c784;
+}
+
+.btn-complete:hover {
+  background: #81c784;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .content-viewer {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .content-title {
+    font-size: 1.6rem;
+  }
+
+  .content-frame {
+    height: 220px;
+  }
+}

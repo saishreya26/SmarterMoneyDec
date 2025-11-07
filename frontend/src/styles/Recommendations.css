@@ -1,0 +1,156 @@
+.recommendations-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #444;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+}
+
+/* AI section */
+.ai-section {
+  margin-bottom: 40px;
+}
+
+.ai-card {
+  background: linear-gradient(135deg, #f8f9ff, #eef1ff);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e0e0ff;
+  line-height: 1.6;
+}
+
+/* Spending Analysis */
+.spending-section {
+  margin-top: 20px;
+}
+
+.analysis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.analysis-card {
+  background: #f9fafc;
+  border-radius: 12px;
+  padding: 15px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.analysis-card h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.analysis-card p {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.analysis-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Gradient backgrounds */
+.gradient-blue {
+  background: linear-gradient(135deg, #5b8df9, #5671f0);
+}
+.gradient-purple {
+  background: linear-gradient(135deg, #a06aff, #8055e4);
+}
+.gradient-green {
+  background: linear-gradient(135deg, #44d7b6, #1cb97f);
+}
+.gradient-orange {
+  background: linear-gradient(135deg, #ffb36b, #ff8f1f);
+}
+.gradient-pink {
+  background: linear-gradient(135deg, #f8839a, #e84b73);
+}
+
+/* Category distribution */
+.category-card {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+}
+
+.category-list {
+  margin-top: 10px;
+}
+
+.category-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.category-item span {
+  flex: 0 0 80px;
+  font-weight: 500;
+}
+
+.progress-bar {
+  flex-grow: 1;
+  background: #e4e7ec;
+  border-radius: 8px;
+  height: 8px;
+  margin: 0 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4e89f9, #3b5be0);
+  transition: width 0.5s ease;
+}
+
+.percent {
+  width: 50px;
+  text-align: right;
+  font-weight: 600;
+  color: #444;
+}
+
+.no-data {
+  color: #777;
+  font-style: italic;
+}
+
+.loading,
+.error {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 50px;
+  color: #555;
+}
+
+.error {
+  color: red;
+}
